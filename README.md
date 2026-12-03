@@ -224,4 +224,3 @@ The DOI, volume and article number will be added when publication details are av
 
 - **Alejandro Almodóvar** — [alejandro.almodovar@upm.es](mailto:alejandro.almodovar@upm.es)
 - Patricia A. Apellániz — [patricia.alonsod@upm.es](mailto:patricia.alonsod@upm.es)
-- Mar Elizo — [mar.ealonso@upm.es](mailto:mar.ealonso@upm.es)
