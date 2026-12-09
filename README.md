@@ -207,15 +207,19 @@ If you use this work, please cite the accepted BDCC article:
 
 ```bibtex
 @article{almodovar2026interpretable,
-  title     = {Interpretable Clinical Classification with {Kolmogorov--Arnold Networks}},
-  author    = {Almod{\'o}var, Alejandro and Apell{\'a}niz, Patricia A. and
-               Elizo, Mar and Garrido, Alba and Fern{\'a}ndez-Salvador, Fernando and
-               Zazo, Santiago and Parras, Juan},
-  journal   = {Big Data and Cognitive Computing},
-  publisher = {MDPI},
-  year      = {2026},
-  note      = {Accepted for publication}
+AUTHOR = {Almodóvar, Alejandro and Apellániz, Patricia A. and Elizo, Mar and Garrido, Alba and Fernández-Salvador, Fernando and Zazo, Santiago and Parras, Juan},
+TITLE = {Interpretable Clinical Classification with Kolmogorov–Arnold Networks},
+JOURNAL = {Big Data and Cognitive Computing},
+VOLUME = {10},
+YEAR = {2026},
+NUMBER = {12},
+ARTICLE-NUMBER = {417},
+URL = {https://www.mdpi.com/2504-2289/10/12/417},
+ISSN = {2504-2289},
+DOI = {10.3390/bdcc10120417}
 }
+
+
 ```
 
 The DOI, volume and article number will be added when publication details are available. The [arXiv preprint](https://doi.org/10.48550/arXiv.2509.16750) remains available in the meantime.
