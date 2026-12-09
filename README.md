@@ -222,7 +222,7 @@ DOI = {10.3390/bdcc10120417}
 
 ```
 
-The DOI, volume and article number will be added when publication details are available. The [arXiv preprint](https://doi.org/10.48550/arXiv.2509.16750) remains available in the meantime.
+Check the article: [Article´s page](https://www.mdpi.com/2504-2289/10/12/417).
 
 ## Contact
 
